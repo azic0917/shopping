@@ -1,18 +1,19 @@
 {
-  "name": "test",
+  "name": "shopping",
   "version": "1.0.0",
-  "description": "testing app",
-  "main": "index.js",
+  "description": "this is testing app",
+  "main": "server.js",
+  "author": "FRANK",
+  "license": "MIT",
   "scripts": {
-    "start": "node index.js",
+    "start": "node server.js",
     "advice": "nodemon advice.js",
     "compute": "node compute.js",
     "suggest": "nodemon suggest.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "FRANK",
-  "license": "MIT",
   "dependencies": {
+    "express": "^5.2.1",
     "moment": "^2.30.1",
     "nodemon": "^3.1.14"
   }
